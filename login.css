@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: auto;
+}
+
+/* LOGIN BOX */
+.login-box {
+    width: 80%;
+    margin: auto;
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* FORM CARD */
+.form-container {
+    background: #fff;
+    border: 2px solid #590000;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 60%;
+    text-align: center;
+}
+
+/* BRAND */
+.form-container .brand {
+    color: #000;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.form-container h2 {
+    color: #590000;
+    margin-bottom: 10px;
+}
+
+.form-container p {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* FORM */
+.form-group {
+    width: 100%;
+    margin: auto;
+    text-align: left;
+    padding-left: 100px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-group input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #590000;
+}
+
+/* CHECKBOX */
+.form-group-checkbox {
+    width: 70%;
+    margin: 10px auto 10px;
+    text-align: start;
+  
+    gap: 8px;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+
+.forgot-link {
+    color: #590000;
+    text-decoration: underline;
+    font-size: 0.9rem;
+}
+
+.forgot-link:hover {
+    color: #a00000;
+}
+/* BUTTON */
+button {
+    background-color: #590000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #a00000;
+}
+
+/* LINK */
+.already-have-account {
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.already-have-account a {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .form-container {
+        width: 70%;
+
+    }
+    .form-group-checkbox{
+        width: 60%;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-box {
+        width: 90%;
+    }
+    .form-group{
+         padding-left: 0px;
+}
+     .form-group-checkbox{
+        width: 100%;
+    }
+    
+    .form-container {
+        width: 85%;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .form-container h2 {
+        font-size: 1.1rem;
+    }
+
+    .form-container p {
+        font-size: 0.8rem;
+    }
+}
