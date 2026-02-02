@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>King's Banquet | Iconic Locations, Exquisite Cuisine</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="./Images/crown2.png">
@@ -246,6 +246,11 @@ arrow -->
 
 
     <script>
+                document.addEventListener("DOMContentLoaded", () => {
+            const sidebar = document.querySelector('.sidebar');
+            sidebar.style.display = 'none';
+        });
+
          function showSidebar(){
             const sidebar = document.querySelector('.sidebar')
             sidebar.style.display = 'flex'
@@ -270,7 +275,7 @@ arrow -->
     });
 
 
-        // Javascript for responsiveness of menu
+        // responsiveness of menu
         const menuBtn = document.querySelector('.menu-btn')
         const navigation = document.querySelector('.navigation')
 
@@ -281,7 +286,7 @@ arrow -->
         })
 
 
-        // javascript for video slider animation
+        // video slider animation
 
         const btns = document.querySelectorAll('.nav-btn');
         const slides = document.querySelectorAll(".video-slide");
@@ -314,7 +319,7 @@ arrow -->
 
   comingSoonLinks.forEach(link => {
     link.addEventListener('click', function(e) {
-      e.preventDefault(); // prevent default link action
+      e.preventDefault(); //this one prevent default link action
       alert('This page is in progress! Check back soon.');
     });
   });

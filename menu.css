@@ -4042,6 +4042,34 @@ Offer container */
     color: white;
 }
 
+      .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+                 .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
+        
+    
 
 
 }
@@ -4376,7 +4404,7 @@ Offer container */
     position: relative;
     width: 280px;
     text-align: left;
-    top:10px
+    top:10px;
     color: black;
     font-weight: 500;
 }
@@ -4783,9 +4811,36 @@ a:hover {
 .footer-bottom a:hover {
     text-decoration: underline;
 }
+   .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+        .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+         margin: auto;
+
+      width: 80%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 80%;
+    cursor: pointer;
+         margin: auto;
 
 }
 
+
+
+}
 
 
 

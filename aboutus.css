@@ -3573,5 +3573,30 @@ a:hover {
     text-decoration: underline; 
 }
 
+   .newsletter form {
+             flex-direction: column;
+            gap:10px;
+          
+
+
+        }
+        .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+    cursor: pointer;
+     
+}
+
 }
 

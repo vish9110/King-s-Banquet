@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="menu-location.css">
     <link rel="icon" type="image/png" href="./Images/crown2.png">
 
-    <title>Document</title>
+    <title>Menu | Burlington | King's Banquet</title>
 </head>
 <body>
     <header>
@@ -504,6 +504,10 @@ function changeQuantity(name, change) {
   }
 }
 
+document.addEventListener("DOMContentLoaded", () => {
+    const sidebar = document.querySelector('.sidebar');
+    sidebar.style.display = 'none';
+});
 
 
 function showSidebar(){

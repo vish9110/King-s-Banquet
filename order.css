@@ -450,26 +450,36 @@ a:hover {
     text-decoration: underline;
 }
 
-.newsletter form {
-    display: flex;
-    margin-top: 10px; 
-}
+      .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
 
-.newsletter input[type="email"] {
+
+        }
+                 .newsletter input[type="email"] {
     padding: 10px;
     border: none;
-    border-radius: 5px 0 0 5px; 
-    flex: 1;
+    display: flex;
+    flex-direction: column;
+      
+
+      width: 100%;
 }
 
 .newsletter button {
-    padding: 10px 15px; 
-    border: none; 
-    border-radius: 0 5px 5px 0;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
     background-color: #ffffff;
     color: #420909;
+    width: 100%;
+       
+
     cursor: pointer;
 }
+        
+    
 
 .footer-bottom {
     text-align: center;
@@ -487,6 +497,30 @@ a:hover {
 }
 
 
+
+@media(min-width: 1025px) and (max-width:1200px){
+      #food {
+    width: 300px;
+    height: 250px;
+    top:100px;
+    position: absolute; 
+    left:300px;
+    transition: left 0.1s ease,  top 0.1s ease; 
+}
+
+#spoon{
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    position: absolute;
+    transition: left 0.1s ease,  top 0.1s ease;
+    left: 0;
+    top: 150px;
+    
+
+
+}
+}
 
 
 @media(max-width: 1024px) {
@@ -836,26 +870,7 @@ a:hover {
     text-decoration: underline; 
 }
 
-.newsletter form {
-    display: flex; 
-    margin-top: 10px; 
-}
 
-.newsletter input[type="email"] {
-    padding: 2px; 
-    border: none;
-    border-radius: 5px 0 0 5px; 
-    flex: 1;
-}
-
-.newsletter button {
-    padding: 10px 15px;
-    border: none;
-    border-radius: 0 5px 5px 0; 
-    background-color: #ffffff; 
-    color: #420909; 
-    cursor: pointer;
-}
 
 .footer-bottom {
     text-align: center;
@@ -871,6 +886,37 @@ a:hover {
 .footer-bottom a:hover {
     text-decoration: underline; 
 }
+      .newsletter form {
+             flex-direction: column;
+             display: flex;
+            gap:10px;
+
+            
+
+
+        }
+                 .newsletter input[type="email"] {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
+        
+    
 
 
     
@@ -1594,7 +1640,34 @@ a:hover {
 }
 
   
+      .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
 
+
+        }
+                 .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
+        
+    
 
 
 
@@ -1976,6 +2049,32 @@ a:hover {
 
 .footer-bottom a:hover {
     text-decoration: underline; 
+}
+   .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+        .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+         margin: auto;
+
+      width: 80%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 80%;
+    cursor: pointer;
+         margin: auto;
+
 }
 
 }

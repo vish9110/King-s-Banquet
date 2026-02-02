@@ -561,6 +561,34 @@ header .navigation .navigation-items a:hover:before{
     form .form-group select {
         width: 90%;
     }
+          .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+                 .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
+        
+    
 }
 
 /* For screens up to 800px */
@@ -781,6 +809,34 @@ header .navigation .navigation-items a:hover:before{
         padding: 8px 15px;
         font-size: 0.9rem;
     }
+          .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+                 .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
+        
+    
 }
 
 
@@ -898,6 +954,36 @@ header .navigation .navigation-items a:hover:before{
     button {
         padding: 6px 12px;
         font-size: 0.8rem;
+ 
     }
+
+       .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+        .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+       
+
+      width: 100%;
 }
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+    cursor: pointer;
+      
+
+}
+}
+
+
 

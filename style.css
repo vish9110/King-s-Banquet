@@ -142,6 +142,7 @@ section{
     display: flex;
     justify-content: center;
     flex-direction: column;
+    background-color: #451010;
     
 }
 
@@ -844,6 +845,7 @@ a:hover {
 
 .newsletter form {
     display: flex;
+   
     margin-top: 10px;
 }
 
@@ -1755,6 +1757,7 @@ a:hover {
 
 
 
+
 }
 
 
@@ -2526,7 +2529,34 @@ Offer container */
     transition: opacity 1s ease;
 }
 
+      .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
 
+
+        }
+                 .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
+        
+    
 
 }
 
@@ -3388,7 +3418,7 @@ Offer container */
     .home {
         width: 100%;
         min-height: 300px;     
-        background-color:blue ;
+        background-color:#5c1111 ;
     }
 
   
@@ -3908,7 +3938,7 @@ display: none;
     .home {
         width: 100%;
         min-height: 300px;     
-        background-color:blue ;
+        background-color:#5c1111 ;
     }
 
   
@@ -4329,6 +4359,32 @@ display: none;
                 width: 100%; 
                 height: auto; 
             }
+              .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+                 .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
         
         
 
@@ -4427,7 +4483,7 @@ display: none;
         display: flex;
         justify-content: center;
         flex-direction: column;
-        background-color:blue ;
+        background-color:#451010 ;
     }
 
     .home .content {
@@ -4952,6 +5008,32 @@ display: none;
                 height: auto; 
             }
         
+        .newsletter form {
+             flex-direction: column;
+            gap:10px;
+            
+
+
+        }
+        .newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+      
+
+      width: 100%;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 0 0px 0px 0;
+    background-color: #ffffff;
+    color: #420909;
+    width: 100%;
+       
+
+    cursor: pointer;
+}
         
 
 
